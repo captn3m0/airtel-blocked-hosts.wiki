@@ -15,14 +15,11 @@ Court orders blocking websites in India are not public, and ISPs don't disclose 
 The list is based on a [similar list by Karan Saini](https://github.com/qurbat/blocked-hosts) which was for ACT Fibernet, Bangalore. Both the lists are based on attempting to lookup these websites, and detecting the signs of blocking. We do this for a lot of popular domains, and compile the list.
 
 4. **How can this list be used?**
-
   1. Some anti-censorship tools allow you to specify a list of sites where the tool should work. You could use this list to minimize the impact/need of such tools.
   2. Legal research on internet censorship in India.
   3. Checking for differences (both operational and technical) in how blocks are implemented across different ISPs in India.
   4. Raising RTIs to the DoT validating whether all these blocks were legal.
-
-And a lot more.
-
+  And a lot more.
 5. **How should this work be cited?**
 
 Airtel Blocked Hosts list, Abhay Rana (Security Researcher)
