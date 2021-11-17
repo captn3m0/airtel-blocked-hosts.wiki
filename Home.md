@@ -16,10 +16,10 @@ The list is based on a [similar list by Karan Saini](https://github.com/qurbat/b
 
 4. **How can this list be used?**
 
-1. Some anti-censorship tools allow you to specify a list of sites where the tool should work. You could use this list to minimize the impact/need of such tools.
-2. Legal research on internet censorship in India.
-3. Checking for differences (both operational and technical) in how blocks are implemented across different ISPs in India.
-4. Raising RTIs to the DoT validating whether all these blocks were legal.
+  1. Some anti-censorship tools allow you to specify a list of sites where the tool should work. You could use this list to minimize the impact/need of such tools.
+  2. Legal research on internet censorship in India.
+  3. Checking for differences (both operational and technical) in how blocks are implemented across different ISPs in India.
+  4. Raising RTIs to the DoT validating whether all these blocks were legal.
 
 And a lot more.
 
